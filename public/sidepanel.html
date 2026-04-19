@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAX ADV Screener</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <main>
+      <h1>SAX ADV Screener</h1>
+      <div class="actions">
+        <button id="analyzeCurrent">Analyze Current Page</button>
+      </div>
+      <details>
+        <summary>Manual source (if brochure not auto-found)</summary>
+        <input id="manualUrl" placeholder="Paste brochure URL (PDF or page URL)" />
+        <textarea id="manualText" placeholder="Or paste ADV text"></textarea>
+        <button id="analyzeManual">Analyze Manual Input</button>
+      </details>
+      <section id="status"></section>
+      <section id="result"></section>
+      <section id="history"></section>
+    </main>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>
